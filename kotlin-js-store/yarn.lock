@@ -1151,9 +1151,9 @@ ee-first@1.1.1:
   integrity sha512-WMwm9LhRUo+WUaRN+vRuETqG89IgZphVSNkdFgeb6sS/E4OrDIN7t48CAewSHXc6C8lefD8KKfr5vY61brQlow==
 
 electron-to-chromium@^1.5.513:
-  version "1.5.517"
-  resolved "https://registry.yarnpkg.com/electron-to-chromium/-/electron-to-chromium-1.5.517.tgz#07baf337dccb7122cd03bd8a2b880550b5b6038c"
-  integrity sha512-xLabu7/GolFWpERFLb/RNIVTAsOEmMfWHcCwFnv0I5yqs9O5FMpMxrmSiceqan+qmqLP9JxM9BLVB0TCzVGAqw==
+  version "1.5.518"
+  resolved "https://registry.yarnpkg.com/electron-to-chromium/-/electron-to-chromium-1.5.518.tgz#2140709aa9b29530a2b20ff61cfb14d77054e59f"
+  integrity sha512-cxFDu0L6zmUM+dcVmAk9AbxsRN6rMIoL93bldEG6dgoSWl1SCV/VfZP0eNT49pR0me3F5VsCMak6Ilwd33FlOg==
 
 emoji-regex@^8.0.0:
   version "8.0.0"
@@ -2129,9 +2129,9 @@ negotiator@~0.6.4, negotiator@~0.6.5:
   integrity sha512-vW9jHoEh5h9LhFq1ty5UHkTKj41A4KXFxNhGt9NjLgftg+90zM0JztED16gRa9p+b/8R36ACwBTomlsQVgXnFQ==
 
 node-releases@^2.0.70:
-  version "2.0.71"
-  resolved "https://registry.yarnpkg.com/node-releases/-/node-releases-2.0.71.tgz#d469bb3dff8318bf94a620c571edc5535b6db135"
-  integrity sha512-cStaBkGexA4a3nKGgUOEwSMTmRkRtj6KQGFAPpa/erYWTA72Hkc63mAP1pAC+TA96cdXdGbX5mKDojzdqRR1Kg==
+  version "2.0.72"
+  resolved "https://registry.yarnpkg.com/node-releases/-/node-releases-2.0.72.tgz#9b9a6974ae43e2fe27ca39945cd892ea47e729a3"
+  integrity sha512-DfKVDIpTT6idibqkOHHrgDpjY30KNm2NDr1i4pTFwDxkhS4C+9ydkx0IAV9WVMYc5kBtCsNTgTc2BXPcdRELDw==
 
 normalize-path@^3.0.0, normalize-path@~3.0.0:
   version "3.0.0"
@@ -2916,9 +2916,9 @@ void-elements@^2.0.0:
   integrity sha512-qZKX4RnBzH2ugr8Lxa7x+0V6XD9Sb/ouARtiasEQCHB1EVU4NXtmHsDDrx1dO4ne5fc3J6EW05BP1Dl0z0iung==
 
 watchpack@^2.5.2:
-  version "2.8.1"
-  resolved "https://registry.yarnpkg.com/watchpack/-/watchpack-2.8.1.tgz#4df4b519da93a1ba4f6c1d4ad1b7bcdcf85a4cf7"
-  integrity sha512-mZ6sbis7A4vftGDR/uoFvAveEMnang//rKk2WB0B34GtXt+p6yMS7lx23s7BozLpFRPlvHoLhjgI6CXns7w5Pg==
+  version "2.9.0"
+  resolved "https://registry.yarnpkg.com/watchpack/-/watchpack-2.9.0.tgz#e4db82255bcd195972bfa41c43140498ed25f889"
+  integrity sha512-K+glJ8igl2fU2AAuAqa2bdIS0tE+3qRBz4ZsBNJsHvlze11ep65b9WmxFiH8aVGnzD6dVbfALoEdOgbQ0aDRCA==
   dependencies:
     graceful-fs "^4.1.2"
 
